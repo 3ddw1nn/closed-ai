@@ -7530,5 +7530,54 @@
     "source": "jobs.khoslaventures.com",
     "snippet": "The Strategic Intelligence & Analysis (SIA) team provides safety intelligence for OpenAI's products by monitoring, analyzing, and forecasting real-world abuse, ...",
     "foundAt": "2026-12-05T17:42:48.892Z"
+  },
+  {
+    "title": "Rachael Myrow",
+    "url": "https://www.npr.org/people/nx-s1-50143/rachael-myrow",
+    "source": "npr.org",
+    "snippet": "November 17, 2026 • The state of California is suing OpenAI over this summer's \"rogue AI\" incident, in which AI agents hacked into the Hugging Face website.",
+    "foundAt": "2026-12-06T17:37:38.606Z"
+  },
+  {
+    "title": "Mixpanel Breach Through Media Upload Endpoint Affects Customer ...",
+    "url": "https://mallory.ai/stories/01a24877-3e61-7afd-aa63-459b5003a713",
+    "source": "mallory.ai",
+    "snippet": "OpenAI confirmed that a security incident at Mixpanel, its third-party analytics provider, led to the exposure of limited identifiable information for some ...",
+    "foundAt": "2026-12-06T17:37:38.606Z"
+  },
+  {
+    "title": "Anthropic, OpenAI AI Models Find Crypto Flaws",
+    "url": "https://casrai.org/news/anthropic-openai-ai-models-cryptography-weaknesses-joint-statement-2026",
+    "source": "casrai.org",
+    "snippet": "Anthropic and OpenAI say their unreleased models found weaknesses in internet cryptography, reported to the US government. Published byGabriel Nieves Castro.",
+    "foundAt": "2026-12-06T17:37:38.606Z"
+  },
+  {
+    "title": "OpenAI Must Release Tumbler Ridge Logs After 8 Deaths",
+    "url": "https://shattered.io/openai-tumbler-ridge-chatgpt-logs-judge-corley-eight-deaths-dec-5/",
+    "source": "shattered.io",
+    "snippet": "OpenAI banned the Tumbler Ridge shooter ChatGPT account months before 8 people died. See why pressure is mounting to release the logs.",
+    "foundAt": "2026-12-06T17:37:38.606Z"
+  },
+  {
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI ...",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+    "source": "theguardian.com",
+    "snippet": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards. The move comes after testing revealed weaknesses ⁠in the encoding that keeps data ...",
+    "foundAt": "2026-12-06T17:37:38.606Z"
+  },
+  {
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "source": "bleepingcomputer.com",
+    "snippet": "That breach impacted several companies, including OpenAI and cryptocurrency portfolio tracker CoinTracker. In December 2025, adult video platform PornHub was ...",
+    "foundAt": "2026-12-06T17:37:38.606Z"
+  },
+  {
+    "title": "Mixpanel discloses a new breach via a flaw in open-source software",
+    "url": "https://mlq.ai/news/mixpanel-discloses-a-new-breach-via-a-flaw-in-open-source-software/",
+    "source": "mlq.ai",
+    "snippet": "Mixpanel was breached in November 2025 through an SMS phishing attack that affected several of its customers, including OpenAI and CoinTracker, BleepingComputer ...",
+    "foundAt": "2026-12-06T17:37:38.606Z"
   }
 ]
