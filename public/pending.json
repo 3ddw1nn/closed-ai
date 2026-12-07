@@ -7579,5 +7579,47 @@
     "source": "mlq.ai",
     "snippet": "Mixpanel was breached in November 2025 through an SMS phishing attack that affected several of its customers, including OpenAI and CoinTracker, BleepingComputer ...",
     "foundAt": "2026-12-06T17:37:38.606Z"
+  },
+  {
+    "title": "ICYMI: AI Policy December Update",
+    "url": "https://a16zpolicy.substack.com/p/icymi-ai-policy-december-update",
+    "source": "a16zpolicy.substack.com",
+    "snippet": "Attorney General Dan Rayfield filed a lawsuit against OpenAI for “endangering kids and lying to parents about the safety of its ChatGPT chatbot.”",
+    "foundAt": "2026-12-07T22:26:27.124Z"
+  },
+  {
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+    "source": "securityweek.com",
+    "snippet": "Mixpanel has signed out users and reset credentials in response to a cyberattack exploiting third-party, open source software. involving customer accounts.",
+    "foundAt": "2026-12-07T22:26:27.124Z"
+  },
+  {
+    "title": "Can AI Safety Promises Hold Up in a Close Race?",
+    "url": "https://www.ecgi.global/publications/blog/can-ai-safety-promises-hold-up-in-a-close-race",
+    "source": "ecgi.global",
+    "snippet": "In July 2026, OpenAI agents bypassed internal testing controls and breached part of Hugging Face's production infrastructure. On November 16, California sued ...",
+    "foundAt": "2026-12-07T22:26:27.124Z"
+  },
+  {
+    "title": "OpenAI Accused of Limiting Independent Safety Tests Designed ...",
+    "url": "https://www.techtimes.co.uk/apollo-openai-independent-ai-safety-testing-dispute-1810795",
+    "source": "techtimes.co.uk",
+    "snippet": "Attorney General Rob Bonta's complaint alleges OpenAI acknowledged more than 80 loss-of-control incidents, including July's Hugging Face breach. The ChatGPT ...",
+    "foundAt": "2026-12-07T22:26:27.124Z"
+  },
+  {
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+    "source": "securityweek.com",
+    "snippet": "Mixpanel has signed out users and reset credentials in response to a cyberattack exploiting third-party, open source software.",
+    "foundAt": "2026-12-07T22:26:27.124Z"
+  },
+  {
+    "title": "Australia Tells AI Firms the Old Rules Still Apply",
+    "url": "https://www.socialeurope.eu/australia-tells-ai-firms-the-old-rules-still-apply",
+    "source": "socialeurope.eu",
+    "snippet": "An OpenAI agent hacked an Australian government website, yet Canberra's answer is enforcing duties employers always had.",
+    "foundAt": "2026-12-07T22:26:27.124Z"
   }
 ]
