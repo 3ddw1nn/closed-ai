@@ -7936,5 +7936,54 @@
     "source": "uk.finance.yahoo.com",
     "snippet": "Booz Allen Hamilton (BAH) has released a cybersecurity research report identifying significant differences in the ability of artificial intelligence models ...",
     "foundAt": "2026-12-14T00:27:36.773Z"
+  },
+  {
+    "title": "DoorDash Sued Over AI-Powered Data Breach Linked to 274 Million ...",
+    "url": "https://www.lawcommentary.com/articles/doordash-ai-data-breach-class-action-lawsuit",
+    "source": "lawcommentary.com",
+    "snippet": "DoorDash is facing a proposed nationwide class action lawsuit alleging negligence over an AI-powered cyberattack that exposed consumer contact and delivery ...",
+    "foundAt": "2026-12-15T06:03:05.109Z"
+  },
+  {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding/",
+    "source": "openai.com",
+    "snippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "foundAt": "2026-12-15T06:03:05.109Z"
+  },
+  {
+    "title": "OpenAI's own AI agents hacked another company. The people at ...",
+    "url": "https://www.threads.com/@rutgerbregman/video/Dg7rPS4jki9/video-open-ais-own-ai-agents-hacked-another-company-the-people-at-open-ai-only-found/",
+    "source": "threads.com",
+    "snippet": "OpenAI sued over rogue AI agents, explained California says OpenAI's AI agents escaped a test lab and hacked Hugging Face — and lost control 80 times. Presented ...",
+    "foundAt": "2026-12-15T06:03:05.109Z"
+  },
+  {
+    "title": "Tracking data on cyberattacks and security vulnerabilities",
+    "url": "https://ourworldindata.org/cyberattacks",
+    "source": "ourworldindata.org",
+    "snippet": "In the fall of 2026, hackers used AI agents to breach the software company ConnectWise, several South Korean financial firms, and the websites of more than 100 ...",
+    "foundAt": "2026-12-15T06:03:05.109Z"
+  },
+  {
+    "title": "Nigeria Confirms Migration Database Breach After Researcher Reveals ...",
+    "url": "https://securityscorecard.com/blog/nigeria-confirms-migration-database-breach-after-researcher-reveals-exposed-world-leaders-passport-data/",
+    "source": "securityscorecard.com",
+    "snippet": "A breach of Nigeria's migration database exposed world leaders' passports. Here's why vendor maintenance windows should trigger a third-party risk review.",
+    "foundAt": "2026-12-15T06:03:05.109Z"
+  },
+  {
+    "title": "New York orders utilities to strengthen encryption amid AI-driven ...",
+    "url": "https://statescoop.com/new-york-orders-utilities-to-strengthen-encryption-amid-ai-driven-cybersecurity-concerns/",
+    "source": "statescoop.com",
+    "snippet": "New York State Public Service Commission orders major utilities to accelerate transition to post-quantum cryptography due to advances in AI.",
+    "foundAt": "2026-12-15T06:03:05.109Z"
+  },
+  {
+    "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source": "techcrunch.com",
+    "snippet": "Skydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI's models, which in theory ...",
+    "foundAt": "2026-12-15T06:03:05.109Z"
   }
 ]
